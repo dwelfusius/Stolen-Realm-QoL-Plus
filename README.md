@@ -9,6 +9,23 @@ Open **Options > Mods** to choose your settings. Hover over a setting for detail
 **Gameplay changes to know about**  
 Upgrade cost per point is on by default. It changes what you pay based on the stats an upgrade adds. Turn it off for the original prices. Walk speed starts at the game default, with 150% and 200% available outside combat.
 
+## What you can toggle
+
+- **Selling** — Sell stacks with a slider, split stacks in the shop’s Sell tab, confirm before selling.
+- **Items** — Send stacks with a slider, show sell value, show how many you own, show crafting uses, compare items in detail.
+- **Upgrading** — Charge gold per stat point gained.
+- **Characters** — Show party screen hover info, show portrait hover info, include damage bonuses and return damage, always show portrait names, show class on map hover, move the camera when clicking a portrait.
+- **Enemies** — Explain special lines, show active enemy skills.
+- **Skills & town** — Show skill area and range, lock the skill bar, show its padlock button, show shopkeeper names in town, highlight movement range with a high-contrast border.
+
+## Other settings
+
+- **Confirm sales from** — Common, Uncommon, Rare, Legendary or Mythic.
+- **Start zoom** — Default, 0%, 25%, 50%, 75% or 100% (near to far).
+- **Walk speed outside combat** — Default, 150% or 200%.
+
+![QoL Plus settings in Options > Mods](mods-menu.png)
+
 ## Gear and shopping
 
 - Press **Left Ctrl** while comparing gear to switch between simple and detailed comparisons. Stash comparisons use your selected character.
@@ -19,7 +36,7 @@ Upgrade cost per point is on by default. It changes what you pay based on the st
 
 ## Combat and exploration
 
-- Hover over a portrait for defenses, damage bonuses and return damage. Hover over a condition icon for its details.
+- Hover over a portrait to see expanded combat stats, including resistances, damage bonuses and return damage.
 - See a yellow movement boundary with a dark edge, especially useful on snow and ice.
 - Set your starting zoom, lock the skill bar and see shopkeeper names and professions in town.
 
@@ -37,5 +54,5 @@ With BepInEx 5 installed and the game closed, place QolPlus.dll in BepInEx/plugi
 
 Include the game and mod versions, the menu you were using and the steps that reproduce the problem. A cropped screenshot helps. Remove private details before sharing logs.
 
-This is an unofficial player mod. Game updates can affect compatibility. The latest condition-hover fix has been tested in isolation and still needs in-game confirmation.
+This is an unofficial player mod. Game updates can affect compatibility.
 
