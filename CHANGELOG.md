@@ -2,7 +2,18 @@
 
 Quality-of-life mod for Stolen Realm: safer selling, clearer tooltips, fairer upgrade prices. Almost every feature can be turned on or off separately.
 
-Versions 0.3.11 through 0.3.17 are local test builds.
+Versions 0.3.11 through 0.3.18 are local test builds.
+
+## 0.3.18 - 2026-12-16
+
+**Added**
+
+- Right-click gear in the stash and choose Equip to put it on the selected character. The previous item stays in their inventory.
+
+**Changed**
+
+- In Combat Stats, positive resistances, damage bonuses and return damage are green. Negative values are red and zero stays neutral.
+- Split now uses the same window as Send and Sell. Pick 25%, 50% or 75% for the new stack, or use the slider.
 
 ## 0.3.17 - 2026-12-16
 
@@ -214,4 +225,3 @@ First version.
 **Enemies**
 - The examine window lists the enemy's active skills, with their normal tooltips.
 - Hover a line under "Special" to read the game's explanation, where it has one.
-
