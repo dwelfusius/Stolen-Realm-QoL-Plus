@@ -2,6 +2,41 @@
 
 Quality-of-life mod for Stolen Realm: safer selling, clearer tooltips, fairer upgrade prices. Almost every feature can be turned on or off separately.
 
+Versions 0.3.11 through 0.3.15 are local test builds.
+
+## 0.3.15 - 2026-12-16
+
+**Fixed**
+- The party picker could show an empty Build label above your stats. It now shows the skill tree name even when a translation is missing.
+
+## 0.3.14 - 2026-12-16
+
+**Added**
+- Hover over a character portrait to see their build in Combat Stats.
+
+**Changed**
+- The party picker and map tooltips now show Build in place of Main Class. The skill tree with the most points spent comes first. A second tree appears once you spend at least 5 points in it.
+
+## 0.3.13 - 2026-12-16
+
+**Fixed**
+- You can now drag chat and the battle log as far right as Reset places them. The bottom-right corner stays in place when you resize the window.
+
+## 0.3.12 - 2026-12-16
+
+**Changed**
+- Chat and battle log controls now sit along the top edge. Drag that edge to move the window or the top-left corner to resize it.
+- Locking the window hides and disables the controls. A minimum width keeps the buttons usable.
+
+## 0.3.11 - 2026-12-15
+
+**Added**
+- Enable Resizable chat & battle log in Options > Mods to move and resize either window. Use A- and A+ to change text size from 60% to 180% in 10% steps. Reset restores the defaults.
+- The game remembers window positions, sizes and text size between sessions.
+
+**Fixed**
+- Chat and the battle log now hide during events so you can read and select choices at the Bonfire and other encounters.
+
 ## 0.3.10 - 2026-12-14
 
 **Fixed**
