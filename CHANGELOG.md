@@ -2,7 +2,19 @@
 
 Quality-of-life mod for Stolen Realm: safer selling, clearer tooltips, fairer upgrade prices. Almost every feature can be turned on or off separately.
 
-Versions 0.3.11 through 0.3.15 are local test builds.
+Versions 0.3.11 through 0.3.17 are local test builds.
+
+## 0.3.17 - 2026-12-16
+
+**Fixed**
+
+- In Examine, hovering over a Special entry now uses the matching active effect. Control Resistance could previously show 0% even when its icon showed a higher value.
+
+## 0.3.16 - 2026-12-16
+
+**Fixed**
+
+- Long messages in chat and the battle log now wrap to fit the window when you resize it or change the text size.
 
 ## 0.3.15 - 2026-12-16
 
